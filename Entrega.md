@@ -117,6 +117,8 @@ Yandel.turnOff();// Aqui se estan ejecutando en un mismo hilo y yandel termina e
 
 
 
+
+
 EJERCICIO 4
 ![image](https://github.com/user-attachments/assets/f82a2db6-b4cd-40c8-9363-4ce4b2631434)
 
